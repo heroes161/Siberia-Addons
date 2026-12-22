@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "siberias-addons",
+	"version": "${version}",
+	"name": "Siberia's Addons",
+	"description": "Siberia's little addons.",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/siberias-addons/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.siberia.addons.SiberiaSAddons"
+		],
+		"fabric-datagen": [
+			"net.siberia.addons.SiberiaSAddonsDataGenerator"
+		]
+	},
+	"mixins": [
+		"siberias-addons.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
